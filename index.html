@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宝石语言桥官方网站</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16 "></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com ">
+    <link rel="preconnect" href="https://fonts.gstatic.com " crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap " rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css ">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#e75a88',secondary:'#f8d0e0'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <style>
+        .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+    </style>
+</head>
+<body class="bg-white min-h-screen">
+    <!-- 导航栏 -->
+    <header class="bg-primary text-white">
+        <nav class="container mx-auto flex items-center justify-between px-4 py-4">
+            <a href="index.html" class="text-2xl font-['Pacifico'] tracking-wider">宝石语言桥</a>
+            <div class="flex space-x-6">
+                <a href="index.html" class="nav-link text-white hover:text-white/90 font-bold">首页</a>
+                <a href="product.html" class="nav-link text-white hover:text-white/90">产品展示</a>
+                <a href="news.html" class="nav-link text-white hover:text-white/90">技术介绍</a>
+                <a href="profile.html" class="nav-link text-white hover:text-white/90">公司简介</a>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- Banner区域 -->
+    <section class="container mx-auto px-4 h-[600px] relative overflow-hidden" id="banner-carousel">
+        <div class="absolute inset-0 bg-gradient-to-r z-10"></div>
+        <div class="carousel-container h-full w-full relative">
+            <div class="carousel-slide absolute inset-0 opacity-100 transition-opacity duration-1000 ease-in-out">
+                <img src="./image/gd1.jpg" alt="宫崎骏动画场景1" class="w-full h-full object-cover object-center">
+            </div>
+            <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out">
+                <img src="./image/gd2.jpg" alt="宫崎骏动画场景2" class="w-full h-full object-cover object-center">
+            </div>
+            <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out">
+                <img src="./image/gd3.jpg" alt="宫崎骏动画场景3" class="w-full h-full object-cover object-center">
+            </div>
+        </div>
+        <!-- 左右切换按钮 -->
+        <button class="carousel-btn prev absolute top-1/2 left-4 transform -translate-y-1/2 w-10 h-10 bg-white/30 hover:bg-white/60 rounded-full flex items-center justify-center text-white z-20 opacity-0 transition-opacity duration-300">
+            <i class="ri-arrow-left-s-line text-xl"></i>
+        </button>
+        <button class="carousel-btn next absolute top-1/2 right-4 transform -translate-y-1/2 w-10 h-10 bg-white/30 hover:bg-white/60 rounded-full flex items-center justify-center text-white z-20 opacity-0 transition-opacity duration-300">
+            <i class="ri-arrow-right-s-line text-xl"></i>
+        </button>
+        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 z-20">
+            <button class="carousel-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white/90 transition-colors duration-300 carousel-dot-active"></button>
+            <button class="carousel-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white/90 transition-colors duration-300"></button>
+            <button class="carousel-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white/90 transition-colors duration-300"></button>
+        </div>
+    </section>
+
+    <!-- 个人简介 -->
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-primary mb-6 border-l-4 border-primary pl-4">产品简介</h2>
+        <div class="bg-white rounded-lg p-6 shadow-sm">
+            <p class="text-gray-800 leading-relaxed">
+                “宝石语言桥”协会，协会成员由宝石与艺术学院以及外国语学院的 部分在校学生组成。协会的日常活动为:外院和宝艺学院的学生们利用自己专业的相关知识，建立宝石专业的术语库，有利于促进梧州宝石行业与外商交流，同时，外院学生翻译一些关于梧州宝石文化的故事，让外商深入的了解梧州宝石行业的发展史，提高外商的合作意愿。协会作为梧州宝石行业与外商沟通和促进合作的桥梁，通过语言的转换使双方得到深入地认识，使梧州宝石更为人所知。
+            
+            </p>
+        </div>
+    </section>
+
+    <!-- 电影作品 -->
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-primary mb-10 border-l-4 border-primary pl-4">新品展示</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- 天空之城 -->
+            <div class="movie-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-120 overflow-hidden">
+                    <img src="./image/001.jpg" alt="天空之城" class="w-full h-full object-cover object-top transition-transform duration-300 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-primary mb-2">《森林之心》</h3>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        在密林深处，古老的橡树守护着传说中的"森林之心"——一颗能让万物共生共息的翡翠宝石。年轻的护林人艾拉历经考验，终于赢得了树灵的信任，得以一睹那颗悬浮在神木核心的璀璨之心。当她将宝石归还大地时，才明白真正的森林之心并非宝石本身，而是所有生命彼此守护、生生不息的承诺。"飞行"与和平理想的向往，以及对战争和环境破坏的批判。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 龙猫 -->
+            <div class="movie-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-120 overflow-hidden">
+                    <img src="./image/002.jpg" alt="龙猫" class="w-full h-full object-cover object-top transition-transform duration-300 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-primary mb-2">《潮汐之心》</h3>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        像被月光抚摸过的潮汐，将海浪的韵律刻进每个切面，让它在人身上继续呼吸。因为它教会我们，生命最美的状态，是既能奔涌向前，也能温柔退守。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 魔女宅急便 -->
+            <div class="movie-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-104 overflow-hidden">
+                    <img src="./image/003.jpg" alt="魔女宅急便" class="w-full h-full object-cover object-top transition-transform duration-300 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-primary mb-2">《森林之泪》</h3>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        森林为每一只离去的飞鸟、每一棵倒下的古树，在黎明时分落下一滴泪。这些泪珠渗入大地，在岁月中沉淀成翠绿的橄榄石，封存了草木的呼吸与四季的记忆。佩戴"森林之泪"的人都懂得，最动人的珠宝，是将为生命颤动过的心，妥帖安放于时光深处。"开了一家宅急便"，并始于独立生活。这部电影讲述了成长和独立的主题，表明年轻人需要采取主动来决定自己的路。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 侧耳倾听 -->
+            <div class="movie-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-120 overflow-hidden">
+                    <img src="./image/004.jpg" alt="侧耳倾听" class="w-full h-full object-cover object-top transition-transform duration-300 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-primary mb-2">《星尘之吻》</h3>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        如同夜空中坠落的星尘凝固而成，传说它是流星最后的吻，触到地面便将瞬间化为永恒。佩戴它的人都懂得，最璀璨的星光，是深夜里与自己对话时的那份宁静。"天泽圣司"的人先前借过，这引发了她的好奇心。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 幽灵公主 -->
+            <div class="movie-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-120 overflow-hidden">
+                    <img src="./image/005(1).jpg" alt="幽灵公主" class="w-full h-full object-cover object-top transition-transform duration-300 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-primary mb-2">《时光琥珀》</h3>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        那枚封存着记忆的戒指，生命从未死去，只是将最灿烂的一刻，托付给了永恒。当将它套上指尖时，终于懂得——珠宝最动人的光芒，是时光沉淀后依然温暖的记忆。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 千与千寻 -->
+            <div class="movie-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-120 overflow-hidden">
+                    <img src="./image/006.jpg" alt="千与千寻" class="w-full h-full object-cover object-top transition-transform duration-300 hover:scale-105" style="object-position: center 40%;">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-primary mb-2">《一梦浮生》</h3>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        那枚名为"一梦浮生"的吊坠，主石是颗如梦似幻的欧泊，内蕴七彩仿佛收纳了整个梦境。每一道光芒都是生命中不可复制的瞬间，佩戴它的人都懂得，最珍贵的珠宝，是让平凡日常绽放异彩的片刻永恒。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- 底部信息 -->
+   <footer class="bg-primary text-white py-10 mt-12">
+    <div class="container mx-auto px-4">
+        <div class="text-center text-white/60">
+            <p>© 2025 宝石语言桥官方网站. 保留所有权利.</p>
+        </div>
+    </div>
+</footer>
+
+    <script id="navHighlight">
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.classList.add('text-white');
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.classList.remove('text-white');
+                });
+            });
+        });
+    </script>
+    
+    <script id="movieCardAnimation">
+        document.addEventListener('DOMContentLoaded', function() {
+            const movieCards = document.querySelectorAll('.movie-card');
+            
+            movieCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.querySelector('img').style.transform = 'scale(1.05)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.querySelector('img').style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+
+    <script id="carouselScript">
+        document.addEventListener('DOMContentLoaded', function() {
+            const slides = document.querySelectorAll('.carousel-slide');
+            const dots = document.querySelectorAll('.carousel-dot');
+            const prevBtn = document.querySelector('.carousel-btn.prev');
+            const nextBtn = document.querySelector('.carousel-btn.next');
+            const carousel = document.getElementById('banner-carousel');
+            let currentSlide = 0;
+            let interval;
+            let isPaused = false;
+
+            // 显示指定索引的幻灯片
+            function showSlide(index) {
+                slides.forEach(slide => slide.style.opacity = '0');
+                dots.forEach(dot => dot.classList.remove('carousel-dot-active'));
+                
+                slides[index].style.opacity = '1';
+                dots[index].classList.add('carousel-dot-active');
+                currentSlide = index;
+            }
+
+            // 切换到下一张幻灯片
+            function nextSlide() {
+                if (isPaused) return;
+                currentSlide = (currentSlide + 1) % slides.length;
+                showSlide(currentSlide);
+            }
+
+            // 切换到上一张幻灯片
+            function prevSlide() {
+                currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+                showSlide(currentSlide);
+            }
+
+            // 设置自动播放
+            function startCarousel() {
+                interval = setInterval(nextSlide, 3000); // 每5秒切换一次
+            }
+
+            // 初始化
+            startCarousel();
+
+            // 鼠标悬停暂停轮播
+            carousel.addEventListener('mouseenter', function() {
+                isPaused = true;
+                clearInterval(interval);
+            });
+
+            // 鼠标离开恢复轮播
+            carousel.addEventListener('mouseleave', function() {
+                isPaused = false;
+                startCarousel();
+            });
+
+            // 点击指示器切换幻灯片
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', function() {
+                    showSlide(index);
+                });
+            });
+
+            // 添加左右按钮点击事件
+            prevBtn.addEventListener('click', function() {
+                prevSlide();
+            });
+
+            nextBtn.addEventListener('click', function() {
+                currentSlide = (currentSlide + 1) % slides.length;
+                showSlide(currentSlide);
+            });
+        });
+    </script>
+</body>
+</html>

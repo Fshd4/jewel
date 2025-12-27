@@ -1,0 +1,62 @@
+/* 新闻详情页特定样式 */
+
+/* 点赞按钮样式 */
+.like-button {
+    transition: all 0.3s ease;
+}
+
+.like-button.active {
+    background-color: #e75a88;
+    color: white;
+}
+
+.like-button:hover:not(.active) {
+    background-color: rgba(231, 90, 136, 0.1);
+}
+
+/* 分享按钮样式 */
+.share-button {
+    transition: all 0.3s ease;
+}
+
+.share-button:hover {
+    background-color: #f1f1f1;
+}
+
+/* 评论区样式 */
+.comment-input {
+    transition: border-color 0.3s ease;
+}
+
+.comment-input:focus {
+    border-color: #e75a88;
+    outline: none;
+}
+
+.submit-comment {
+    transition: background-color 0.3s ease;
+}
+
+.submit-comment:hover {
+    background-color: rgba(231, 90, 136, 0.9);
+}
+
+/* 评论项样式 */
+.comment-item {
+    transition: all 0.3s ease;
+    border-bottom: 1px solid #f1f1f1;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.comment-item:hover {
+    transform: translateX(5px);
+}
+
+.comment-like-button {
+    transition: all 0.3s ease;
+}
+
+.comment-like-button.active {
+    color: #e75a88;
+} 

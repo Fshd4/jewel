@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/detail.css">
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#e75a88',secondary:'#f8d0e0'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+   <!-- 导航栏 -->
+   <header class="bg-primary text-white">
+    <nav class="container mx-auto flex items-center justify-between px-4 py-4">
+        <a href="index.html" class="text-2xl font-['Pacifico'] tracking-wider">宫</a>
+        <div class="flex space-x-6">
+            <a href="index.html" class="nav-link text-white hover:text-white/90 font-bold">首页</a>
+                <a href="product.html" class="nav-link text-white hover:text-white/90">产品展示</a>
+                <a href="news.html" class="nav-link text-white hover:text-white/90">技术介绍</a>
+                <a href="profile.html" class="nav-link text-white hover:text-white/90">公司简介</a>
+        </div>
+    </nav>
+</header>
+    <main class="container mx-auto px-4 py-8 max-w-6xl">
+        <!-- 面包屑导航 -->
+        <div class="flex items-center text-sm text-gray-500 mb-6">
+            <a href="宫崎骏个人页面.html" class="hover:text-primary">首页</a>
+            <span class="mx-2">/</span>
+            <a href="宫崎骏个人页面.html#recommended-works" class="hover:text-primary">推荐作品</a>
+            <span class="mx-2">/</span>
+            <span class="text-primary">千与千寻</span>
+        </div>
+        
+        <!-- 作品详情 -->
+        <div class="bg-white rounded-lg shadow-sm overflow-hidden mb-12">
+            <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-1/3 p-6">
+                    <img src="./images/10.jpg" 
+                         alt="千与千寻" 
+                         class="w-full h-auto rounded-lg shadow-md">
+                </div>
+                <div class="lg:w-2/3 p-6 lg:p-8">
+                    <h1 class="text-4xl font-bold text-primary mb-2">千与千寻</h1>
+                    <h2 class="text-xl text-gray-600 mb-6">Spirited Away (2001)</h2>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
+                        <div>
+                            <p class="text-gray-500 mb-1">导演</p>
+                            <p class="text-gray-800 font-medium">宫崎骏</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-500 mb-1">制片</p>
+                            <p class="text-gray-800 font-medium">铃木敏夫</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-500 mb-1">上映日期</p>
+                            <p class="text-gray-800 font-medium">2001年7月20日</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-500 mb-1">片长</p>
+                            <p class="text-gray-800 font-medium">125分钟</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-500 mb-1">评分</p>
+                            <div class="flex items-center">
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-half-fill"></i>
+                                </div>
+                                <span class="ml-2 text-gray-800 font-medium">9.3/10</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-500 mb-1">获奖</p>
+                            <p class="text-gray-800 font-medium">第75届奥斯卡最佳动画长片</p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4 text-gray-700 leading-relaxed mb-6">
+                        <h3 class="text-xl font-bold text-primary">剧情简介</h3>
+                        <p>10岁的少女千寻与父母一起搬家，在搬家途中误入一条神秘隧道，来到了一个奇特的世界。在这个世界中，她的父母因贪吃变成了猪，而千寻则被迫在一家名为"汤屋"的澡堂工作，以寻找救出父母的方法。</p>
+                        <p>在汤屋工作期间，千寻结识了许多奇特的角色，包括神秘的少年白龙（后来得知名为"白"）、无脸男、锅炉爷爷和汤婆婆等。在这个充满魔法和危险的世界里，千寻逐渐成长，变得更加勇敢和独立。</p>
+                        <p>最终，千寻凭借自己的智慧和勇气，成功救出了父母，并与白龙约定将来再次相见。这部电影不仅讲述了一个奇幻的冒险故事，还蕴含了对成长、勇气、友情和环保的深刻思考。</p>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <span class="px-3 py-1 bg-secondary text-primary rounded-full text-sm">奇幻冒险</span>
+                        <span class="px-3 py-1 bg-secondary text-primary rounded-full text-sm">成长</span>
+                        <span class="px-3 py-1 bg-secondary text-primary rounded-full text-sm">日本动画</span>
+                        <span class="px-3 py-1 bg-secondary text-primary rounded-full text-sm">吉卜力工作室</span>
+                        <span class="px-3 py-1 bg-secondary text-primary rounded-full text-sm">神话元素</span>
+                    </div>
+                    
+                    <div class="flex space-x-4">
+                        <button class="px-6 py-2 bg-primary text-white rounded-button hover:bg-primary/90 transition-colors flex items-center">
+                            <i class="ri-play-fill mr-2"></i>
+                            观看预告片
+                        </button>
+                        <button class="px-6 py-2 border border-primary text-primary rounded-button hover:bg-primary/10 transition-colors flex items-center">
+                            <i class="ri-heart-line mr-2"></i>
+                            收藏
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 角色介绍 -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-primary mb-8">主要角色</h2>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm text-center">
+                    <img src="./images/31.jpg" alt="千寻" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">千寻</h3>
+                        <p class="text-gray-600 text-sm">10岁的人类少女，故事主角</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm text-center">
+                    <img src="./images/32.jpg" alt="白龙" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">白龙</h3>
+                        <p class="text-gray-600 text-sm">河神，能变成人形的龙</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm text-center">
+                    <img src="./images/33.jpg" alt="汤婆婆" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">汤婆婆</h3>
+                        <p class="text-gray-600 text-sm">澡堂老板，强大的女巫</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm text-center">
+                    <img src="./images/34.jpg" alt="无脸男" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">无脸男</h3>
+                        <p class="text-gray-600 text-sm">神秘的孤独精灵</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm text-center">
+                    <img src="./images/35.jpg" alt="锅炉爷爷" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">锅炉爷爷</h3>
+                        <p class="text-gray-600 text-sm">澡堂的锅炉工人</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 剧照展示 -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-primary mb-8">精彩剧照</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <img src="./images/36.jpg" alt="汤屋外观" class="gallery-img w-full h-40 object-cover rounded-lg shadow-sm">
+                <img src="./images/37.jpg" alt="千寻和白龙" class="gallery-img w-full h-40 object-cover rounded-lg shadow-sm">
+                <img src="./images/38.jpg" alt="海上列车" class="gallery-img w-full h-40 object-cover rounded-lg shadow-sm">
+                <img src="./images/39.jpg" alt="无脸男" class="gallery-img w-full h-40 object-cover rounded-lg shadow-sm">
+                <img src="./images/40.jpg" alt="变成猪的父母" class="gallery-img w-full h-40 object-cover rounded-lg shadow-sm">
+                <img src="./images/41.jpg" alt="龙形态的白龙" class="gallery-img w-full h-40 object-cover rounded-lg shadow-sm">
+                <img src="./images/42.jpg" alt="汤屋工作场景" class="gallery-img w-full h-40 object-cover rounded-lg shadow-sm">
+                <img src="./images/43.jpg" alt="千寻和钱婆婆" class="gallery-img w-full h-40 object-cover rounded-lg shadow-sm">
+            </div>
+        </section>
+        
+        <!-- 相关作品推荐 -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-primary mb-8">相关作品推荐</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div   class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <img src="./images/44.jpg" alt="龙猫" class="w-full h-60 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">龙猫</h3>
+                        <p class="text-gray-600 text-sm">1988年</p>
+                    </div>
+                </div>
+                
+                <div   class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <img src="./images/13.jpg" alt="哈尔的移动城堡" class="w-full h-60 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">哈尔的移动城堡</h3>
+                        <p class="text-gray-600 text-sm">2004年</p>
+                    </div>
+                </div>
+                
+                <div   class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <img src="./images/12.jpg" alt="幽灵公主" class="w-full h-60 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">幽灵公主</h3>
+                        <p class="text-gray-600 text-sm">1997年</p>
+                    </div>
+                </div>
+                
+                <div   class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <img src="./images/45.jpg" alt="天空之城" class="w-full h-60 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-gray-800">天空之城</h3>
+                        <p class="text-gray-600 text-sm">1986年</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 图片查看模态框 -->
+    <div id="imageModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <!-- 底部信息 -->
+    <footer class="bg-primary text-white py-10 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/60">
+                <p>© 2025 宫崎骏官方网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const galleryImages = document.querySelectorAll('.gallery-img');
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            const closeBtn = document.querySelector('.modal-close');
+            
+            // 导航栏悬停效果
+            navLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.classList.add('text-white');
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.classList.remove('text-white');
+                });
+            });
+            
+            // 图片画廊点击查看大图
+            galleryImages.forEach(img => {
+                img.addEventListener('click', function() {
+                    modal.style.display = 'flex';
+                    modalImg.src = this.src;
+                });
+            });
+            
+            // 关闭模态框
+            closeBtn.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            // 点击模态框外部关闭
+            window.addEventListener('click', function(event) {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html> 

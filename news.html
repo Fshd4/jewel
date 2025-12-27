@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宝石语言桥技术动态</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/news.css">
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#e75a88',secondary:'#f8d0e0'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+</head>
+<body class="bg-white min-h-screen">
+    <!-- 导航栏 -->
+     <header class="bg-primary text-white">
+        <nav class="container mx-auto flex items-center justify-between px-4 py-4">
+            <a href="index.html" class="text-2xl font-['Pacifico'] tracking-wider">宝石语言桥</a>
+            <div class="flex space-x-6">
+                <a href="index.html" class="nav-link text-white hover:text-white/90 font-bold">首页</a>
+                <a href="product.html" class="nav-link text-white hover:text-white/90">产品展示</a>
+                <a href="news.html" class="nav-link text-white hover:text-white/90">技术介绍</a>
+                <a href="profile.html" class="nav-link text-white hover:text-white/90">公司简介</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="bg-gradient-to-r from-primary/10 to-secondary/10 py-12">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold text-primary text-center">Beauty of Carving</h1>
+            <p class="text-gray-600 text-center mt-4 max-w-2xl mx-auto">
+                
+            </p>
+        </div>
+    </section>
+
+    <!-- 页面内容 -->
+    <div class="container mx-auto px-4 py-8">
+        <!-- 新闻网格 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            <!-- 新闻1 -->
+            <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-80 overflow-hidden">
+                    <img src="./image/js1.jpg" alt="吉卜力美术馆" class="w-full h-full object-cover object-top">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm text-gray-500"></span>
+                        <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full"></span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Blank shaping</h3>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Blank shaping of synthetic gemstones is a key intermediate process after rough blank preparation and before precision cutting & polishing. It involves trimming the raw synthetic gemstone blanks into preliminary fixed shapes (e.g., basic rounds, ovals) by means of cutting, grinding or sawing. This step removes excess material, eliminates surface defects, and lays a standardized foundation for subsequent fine processing to ensure the final products meet design specifications
+                    </p>
+                    <a href="news_detail.html?id=1" class="text-primary font-medium hover:underline inline-flex items-center">
+                    </a>
+                </div>
+            </div>
+
+            <!-- 新闻2 -->
+            <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-80 overflow-hidden">
+                    <img src="./image/js2.jpg" alt="宫崎骏获奖" class="w-full h-full object-cover object-top">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm text-gray-500"></span>
+                        <span class="bg-secondary/30 text-primary text-xs px-3 py-1 rounded-full"></span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Rough carving</h3>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Blank shaping of synthetic gemstones is a primary machining process for synthetic gemstone rough blanks. It uses specialized cutting or grinding equipment to remove excess material from the rough blanks, trimming them into a preliminary shape that matches the size and outline of the target finished gemstone. This step bridges the gap between unprocessed rough blanks and refined finished products, laying a solid foundation for subsequent cutting and polishing procedures.
+                    </p>
+                    <a href="news_detail.html?id=2" class="text-primary font-medium hover:underline inline-flex items-center">
+                        
+                    </a>
+                </div>
+            </div>
+
+            <!-- 新闻3 -->
+            <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-80 overflow-hidden">
+                    <img src="./image/js3.jpg" alt="新作品" class="w-full h-full object-cover object-top">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm text-gray-500"></span>
+                        <span class="bg-blue-100 text-blue-600 text-xs px-3 py-1 rounded-full"></span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Fine carving</h3>
+                    <p class="text-gray-600 text-sm mb-4">
+                        The fine carving of synthetic gemstones is a precision processing procedure for shaped synthetic gem blanks. It adopts professional tools like diamond carving knives and relies on manual craftsmanship or CNC precision control to trim the blank’s edge details, correct shape deviations, and carve delicate patterns or textures on its surface. This step refines the gem’s appearance and elevates its ornamental value, preparing it for subsequent polishing.
+                    </p>
+                    <a href="news_detail.html?id=3" class="text-primary font-medium hover:underline inline-flex items-center">
+                        
+                    </a>
+                </div>
+            </div>
+
+            <!-- 新闻4 -->
+            <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-80 overflow-hidden">
+                    <img src="./image/js6.jpg" alt="电影节" class="w-full h-full object-cover object-top">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm text-gray-500"></span>
+                        <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full"></span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Pierced carving</h3>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Hollow carving of synthetic gemstones is a delicate processing technique that hollows out partial areas of synthetic gem blanks while retaining the main structure. By removing redundant material through precise cutting and engraving tools, it creates openwork patterns, three-dimensional layers and light-transmitting effects. This craft enhances the aesthetic appeal and artistic value of synthetic gem products, being widely used in jewelry making and decorative items.
+                    </p>
+                    <a href="news_detail.html?id=4" class="text-primary font-medium hover:underline inline-flex items-center">
+                        
+                    </a>
+                </div>
+            </div>
+
+            <!-- 新闻5 -->
+            <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-80 overflow-hidden">
+                    <img src="./image/js7.jpg" alt="画集" class="w-full h-full object-cover object-top">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm text-gray-500"></span>
+                        <span class="bg-green-100 text-green-600 text-xs px-3 py-1 rounded-full"></span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Polishing</h3>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Polishing of synthetic gemstones is a crucial post - cutting finishing process. By using abrasive materials of varying grits and specialized tools, it grinds and buffs the cut surfaces of synthetic gemstone blanks. This procedure eliminates surface scratches, enhances surface smoothness and luster, and fully brings out the gemstone’s brilliance and clarity. It is a key step in transforming rough synthetic gemstone blanks into marketable finished products.
+                    </p>
+                    <a href="news_detail.html?id=5" class="text-primary font-medium hover:underline inline-flex items-center">
+                    </a>
+                </div>
+            </div>
+
+            <!-- 新闻6 -->
+            <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                <div class="h-80 overflow-hidden">
+                    <img src="./image/js8.jpg" alt="主题乐园" class="w-full h-full object-cover object-top">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm text-gray-500"></span>
+                        <span class="bg-purple-100 text-purple-600 text-xs px-3 py-1 rounded-full">项目</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Edge trimming</h3>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Trimming of synthetic gemstones is a critical pre-finishing process applied to gemstone rough blanks. It involves removing irregular edges, redundant materials, and surface flaws from the blanks using specialized tools like diamond cutters. This step shapes the gemstone into a preliminary regular form, creating a stable base for subsequent cutting, polishing and other precision processing procedures, thus ensuring the final product meets design specifications.
+                    </p>
+                    <a href="news_detail.html?id=6" class="text-primary font-medium hover:underline inline-flex items-center">
+                        
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 分页 -->
+        <div class="flex justify-center mt-12 mb-16">
+            <nav class="inline-flex rounded-md shadow-sm">
+                <a href="#" class="px-4 py-2 border border-gray-300 text-sm font-medium rounded-l-md text-gray-700 bg-white hover:bg-gray-50">
+                    上一页
+                </a>
+                <a href="#" class="px-4 py-2 border-t border-b border-gray-300 text-sm font-medium text-primary bg-primary/5">
+                    1
+                </a>
+                <a href="#" class="px-4 py-2 border-t border-b border-gray-300 text-sm font-medium text-gray-700 bg-white hover:bg-gray-50">
+                    2
+                </a>
+                <a href="#" class="px-4 py-2 border-t border-b border-gray-300 text-sm font-medium text-gray-700 bg-white hover:bg-gray-50">
+                    3
+                </a>
+                <span class="px-4 py-2 border-t border-b border-gray-300 text-sm font-medium text-gray-700 bg-white">
+                    ...
+                </span>
+                <a href="#" class="px-4 py-2 border border-gray-300 text-sm font-medium rounded-r-md text-gray-700 bg-white hover:bg-gray-50">
+                    下一页
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- 底部信息 -->
+    <footer class="bg-primary text-white py-10 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/60">
+                <p>© 2025 宝石语言桥官方网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="navHighlight">
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.classList.add('text-white');
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.classList.remove('text-white');
+                });
+            });
+        });
+    </script>
+    
+    <script id="newsCardAnimation">
+        document.addEventListener('DOMContentLoaded', function() {
+            const newsCards = document.querySelectorAll('.news-card');
+            
+            newsCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.querySelector('img').style.transform = 'scale(1.05)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.querySelector('img').style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

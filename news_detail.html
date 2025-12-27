@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宫崎骏 - 新闻详情</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/news_detail.css">
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#e75a88',secondary:'#f8d0e0'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- 导航栏 -->
+     <header class="bg-primary text-white">
+        <nav class="container mx-auto flex items-center justify-between px-4 py-4">
+            <a href="index.html" class="text-2xl font-['Pacifico'] tracking-wider">宝石语言桥</a>
+            <div class="flex space-x-6">
+                <a href="index.html" class="nav-link text-white hover:text-white/90 font-bold">首页</a>
+                <a href="product.html" class="nav-link text-white hover:text-white/90">产品展示</a>
+                <a href="news.html" class="nav-link text-white hover:text-white/90">技术介绍</a>
+                <a href="profile.html" class="nav-link text-white hover:text-white/90">公司简介</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="bg-gradient-to-r from-primary/10 to-secondary/10 py-12">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold text-primary text-center news-title"></h1>
+            <p class="text-gray-600 text-center mt-4 news-date"></p>
+        </div>
+    </section>
+
+    <!-- 新闻内容 -->
+    <main class="container mx-auto px-4 py-8 max-w-6xl">
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+            <!-- 新闻图片 -->
+            <div class="h-96 overflow-hidden">
+                <img src="" alt="" class="w-full h-full object-cover news-image">
+            </div>
+            
+            <!-- 新闻内容 -->
+            <div class="p-8">
+                <div class="flex items-center justify-between mb-6">
+                    <span class="news-category bg-primary/10 text-primary text-sm px-4 py-1 rounded-full"></span>
+                    <div class="flex items-center space-x-4">
+                        <button class="like-button flex items-center space-x-2 px-4 py-2 rounded-full border border-primary text-primary">
+                            <i class="ri-heart-line"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="share-button flex items-center space-x-2 px-4 py-2 rounded-full border border-gray-300 text-gray-600">
+                            <i class="ri-share-line"></i>
+                            <span>分享</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="prose max-w-none news-content">
+                    <!-- 新闻内容将通过JavaScript动态插入 -->
+                </div>
+            </div>
+        </article>
+
+        <!-- 评论区 -->
+        <section class="mt-8 bg-white rounded-lg shadow-sm p-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">评论</h3>
+            
+            <!-- 评论输入框 -->
+            <div class="mb-8">
+                <textarea
+                    class="comment-input w-full p-4 border border-gray-200 rounded-lg"
+                    rows="4"
+                    placeholder="写下你的评论..."
+                ></textarea>
+                <div class="flex justify-end mt-4">
+                    <button class="submit-comment bg-primary text-white px-6 py-2 rounded-full">
+                        发表评论
+                    </button>
+                </div>
+            </div>
+
+            <!-- 评论列表 -->
+            <div class="space-y-6" id="comments-list">
+                <!-- 评论将通过JavaScript动态插入 -->
+            </div>
+        </section>
+    </main>
+
+    <!-- 底部信息 -->
+    <footer class="bg-primary text-white py-10 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/60">
+                <p>© 2025 宫崎骏官方网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 新闻数据
+        const newsData = {
+            1: {
+                title: "吉卜力美术馆推出宫崎骏回顾展",
+                date: "2025年7月5日",
+                category: "活动",
+                image: "./images/23.jpg",
+                content: `
+                    <p class="mb-4">东京三鹰市的吉卜力美术馆将于本月15日起举办为期三个月的宫崎骏作品回顾展。此次展览将全面展示宫崎骏导演在其职业生涯中创作的手稿、分镜和创作灵感来源。</p>
+                    
+                    <p class="mb-4">展览分为多个主题区域，包括：</p>
+                    <ul class="list-disc pl-6 mb-4">
+                        <li>早期作品手稿区</li>
+                        <li>动画分镜展示区</li>
+                        <li>创作灵感探源区</li>
+                        <li>互动体验区</li>
+                    </ul>
+
+                    <p class="mb-4">吉卜力美术馆馆长表示："这是迄今为止最完整的宫崎骏作品展览，不仅展示了作品本身，更重要的是展现了创作背后的故事和灵感。我们希望通过这次展览，让观众能够更深入地了解宫崎骏的创作世界。"</p>
+
+                    <p class="mb-4">展览期间还将举办多场讲座和工作坊，邀请业内专家和宫崎骏的合作伙伴分享创作经验和幕后故事。</p>
+                `
+            },
+            2: {
+                title: "宫崎骏荣获2025年度终身成就奖",
+                date: "2025年7月2日",
+                category: "荣誉",
+                image: "./images/24.jpg",
+                content: `
+                    <p class="mb-4">在昨日举行的国际动画电影协会年度颁奖典礼上，宫崎骏获得了终身成就奖，以表彰他对全球动画艺术的杰出贡献。</p>
+
+                    <p class="mb-4">评委会在颁奖词中这样评价道："宫崎骏用他独特的视角和精湛的技艺，为世界带来了无数充满想象力和人文关怀的作品。他不仅是一位杰出的动画导演，更是一位伟大的艺术家和思想家。"</p>
+
+                    <p class="mb-4">获奖后，宫崎骏通过视频发表了获奖感言："感谢大家的认可。动画是一种神奇的艺术形式，它能够传达我们对世界的理解和期望。我会继续努力创作，为观众带来更多优秀的作品。"</p>
+                `
+            },
+            3: {
+                title: "吉卜力工作室宣布新作品制作计划",
+                date: "2025年6月28日",
+                category: "新作",
+                image: "./images/19.jpg",
+                content: `
+                    <p class="mb-4">吉卜力工作室官方宣布，宫崎骏将监制一部新的动画长片，预计2026年上映。该作品将探讨人与自然和谐共处的主题。</p>
+
+                    <p class="mb-4">新作品的主创团队包括：</p>
+                    <ul class="list-disc pl-6 mb-4">
+                        <li>监制：宫崎骏</li>
+                        <li>导演：宫崎吾朗</li>
+                        <li>音乐：久石让</li>
+                    </ul>
+
+                    <p class="mb-4">工作室表示，这部新作将延续吉卜力一贯的制作理念，采用手绘动画为主，3D技术为辅的创作方式。故事将聚焦于一个小女孩与森林精灵之间的奇妙冒险。</p>
+                `
+            },
+            4: {
+                title: "全球吉卜力电影节将在北京举办",
+                date: "2025年6月20日",
+                category: "活动",
+                image: "./images/20.jpg",
+                content: `
+                    <p class="mb-4">第五届全球吉卜力电影节将于今年9月在北京举行，为期一周的活动将放映宫崎骏的全部作品，并邀请多位动画专家进行讲座。</p>
+
+                    <p class="mb-4">电影节期间的主要活动包括：</p>
+                    <ul class="list-disc pl-6 mb-4">
+                        <li>经典作品放映</li>
+                        <li>专家讲座系列</li>
+                        <li>动画工作坊</li>
+                        <li>周边展销会</li>
+                    </ul>
+
+                    <p class="mb-4">组委会表示："这是吉卜力电影节首次在中国大陆举办，我们希望通过这次活动，让更多中国观众近距离感受宫崎骏的动画艺术魅力。"</p>
+                `
+            },
+            5: {
+                title: "宫崎骏完整作品集画册即将发行",
+                date: "2025年6月15日",
+                category: "出版",
+                image: "./images/21.jpg",
+                content: `
+                    <p class="mb-4">一套收录宫崎骏所有作品原画、分镜和设计稿的豪华画册将于下月发行，这是迄今为止最全面的宫崎骏艺术作品集。</p>
+
+                    <p class="mb-4">画册内容包括：</p>
+                    <ul class="list-disc pl-6 mb-4">
+                        <li>原创手绘稿</li>
+                        <li>分镜设计图</li>
+                        <li>场景概念图</li>
+                        <li>角色设计图</li>
+                        <li>创作手记</li>
+                    </ul>
+
+                    <p class="mb-4">出版社表示："这套画册不仅是一部艺术集，更是一部完整的创作历程记录。我们希望通过这套画册，让读者能够深入了解宫崎骏的创作过程和艺术理念。"</p>
+                `
+            },
+            6: {
+                title: "吉卜力主题乐园扩建计划公布",
+                date: "2025年6月8日",
+                category: "项目",
+                image: "./images/22.jpg",
+                content: `
+                    <p class="mb-4">日本爱知县的吉卜力主题乐园宣布扩建计划，将新增《千与千寻》和《哈尔的移动城堡》主题区域，预计2026年底完工。</p>
+
+                    <p class="mb-4">新增设施包括：</p>
+                    <ul class="list-disc pl-6 mb-4">
+                        <li>汤婆婆的汤屋完整重现</li>
+                        <li>可移动的哈尔城堡模型</li>
+                        <li>互动体验区</li>
+                        <li>主题餐厅</li>
+                    </ul>
+
+                    <p class="mb-4">项目负责人表示："我们希望能够为游客创造一个真实的吉卜力世界，让他们能够身临其境地体验动画中的场景。"</p>
+                `
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // 获取URL参数中的新闻ID
+            const urlParams = new URLSearchParams(window.location.search);
+            const newsId = parseInt(urlParams.get('id')) || 1;
+            const news = newsData[newsId];
+
+            // 加载新闻内容
+            if (news) {
+                document.querySelector('.news-title').textContent = news.title;
+                document.querySelector('.news-date').textContent = news.date;
+                document.querySelector('.news-category').textContent = news.category;
+                document.querySelector('.news-image').src = news.image;
+                document.querySelector('.news-image').alt = news.title;
+                document.querySelector('.news-content').innerHTML = news.content;
+            }
+
+            // 点赞功能
+            const likeButton = document.querySelector('.like-button');
+            const likeCount = document.querySelector('.like-count');
+            let isLiked = false;
+            let likes = parseInt(localStorage.getItem(`news_${newsId}_likes`) || '0');
+            
+            // 初始化点赞状态
+            if (localStorage.getItem(`news_${newsId}_liked`) === 'true') {
+                isLiked = true;
+                likeButton.classList.add('active');
+                const icon = likeButton.querySelector('i');
+                icon.className = 'ri-heart-fill';
+            }
+            likeCount.textContent = likes;
+
+            likeButton.addEventListener('click', () => {
+                isLiked = !isLiked;
+                likes = isLiked ? likes + 1 : likes - 1;
+                likeCount.textContent = likes;
+                likeButton.classList.toggle('active');
+                const icon = likeButton.querySelector('i');
+                icon.className = isLiked ? 'ri-heart-fill' : 'ri-heart-line';
+                
+                // 保存状态到localStorage
+                localStorage.setItem(`news_${newsId}_liked`, isLiked);
+                localStorage.setItem(`news_${newsId}_likes`, likes);
+            });
+
+            // 分享功能
+            const shareButton = document.querySelector('.share-button');
+            shareButton.addEventListener('click', () => {
+                const url = window.location.href;
+                navigator.clipboard.writeText(url).then(() => {
+                    alert('链接已复制到剪贴板！');
+                });
+            });
+
+            // 评论功能
+            const commentsList = document.getElementById('comments-list');
+            const commentInput = document.querySelector('.comment-input');
+            const submitComment = document.querySelector('.submit-comment');
+
+            // 从localStorage获取评论数据
+            let comments = JSON.parse(localStorage.getItem(`news_${newsId}_comments`) || '[]');
+
+            // 渲染评论
+            function renderComments() {
+                commentsList.innerHTML = comments.map(comment => `
+                    <div class="comment-item">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h4 class="font-bold text-gray-800">${comment.author}</h4>
+                                <span class="text-sm text-gray-500">${comment.date}</span>
+                            </div>
+                            <button class="comment-like-button ${comment.isLiked ? 'active' : ''}" data-id="${comment.id}">
+                                <i class="ri-heart-${comment.isLiked ? 'fill' : 'line'}"></i>
+                                <span>${comment.likes}</span>
+                            </button>
+                        </div>
+                        <p class="text-gray-700">${comment.content}</p>
+                    </div>
+                `).join('');
+
+                // 绑定评论点赞事件
+                document.querySelectorAll('.comment-like-button').forEach(button => {
+                    button.addEventListener('click', () => {
+                        const commentId = parseInt(button.dataset.id);
+                        const comment = comments.find(c => c.id === commentId);
+                        if (comment) {
+                            comment.isLiked = !comment.isLiked;
+                            comment.likes += comment.isLiked ? 1 : -1;
+                            localStorage.setItem(`news_${newsId}_comments`, JSON.stringify(comments));
+                            renderComments();
+                        }
+                    });
+                });
+            }
+
+            // 初始渲染评论
+            renderComments();
+
+            // 提交评论
+            submitComment.addEventListener('click', () => {
+                const content = commentInput.value.trim();
+                if (content) {
+                    const newComment = {
+                        id: Date.now(),
+                        author: "访客用户",
+                        date: new Date().toLocaleString(),
+                        content: content,
+                        likes: 0,
+                        isLiked: false
+                    };
+                    comments.unshift(newComment);
+                    localStorage.setItem(`news_${newsId}_comments`, JSON.stringify(comments));
+                    commentInput.value = '';
+                    renderComments();
+                }
+            });
+
+            // 导航栏高亮
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.classList.add('text-white');
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.classList.remove('text-white');
+                });
+            });
+        });
+    </script>
+</body>
+</html> 

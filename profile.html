@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>公司简介</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#e75a88',secondary:'#f8d0e0'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+   <!-- 导航栏 -->
+    <header class="bg-primary text-white">
+        <nav class="container mx-auto flex items-center justify-between px-4 py-4">
+            <a href="index.html" class="text-2xl font-['Pacifico'] tracking-wider">宝石语言桥</a>
+            <div class="flex space-x-6">
+                <a href="index.html" class="nav-link text-white hover:text-white/90 font-bold">首页</a>
+                <a href="product.html" class="nav-link text-white hover:text-white/90">产品展示</a>
+                <a href="news.html" class="nav-link text-white hover:text-white/90">技术介绍</a>
+                <a href="profile.html" class="nav-link text-white hover:text-white/90">公司简介</a>
+        </div>
+    </nav>
+</header>
+
+<!-- 页面标题 -->
+<section class="bg-gradient-to-r from-primary/10 to-secondary/10 py-12">
+    <div class="container mx-auto px-4">
+        <h1 class="text-4xl font-bold text-primary text-center">association profile</h1>
+        <p class="text-gray-600 text-center mt-4 max-w-2xl mx-auto">
+            
+        </p>
+    </div>
+</section>
+
+<main class="container mx-auto px-4 py-8 max-w-6xl">
+        <!-- 宫崎骏简介模块 -->
+        <section class="mb-12 bg-white rounded-lg shadow-sm overflow-hidden">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/3 p-6">
+                    <img src="./image/001.jpg" 
+                         alt="宫崎骏" 
+                         class="w-full h-auto rounded-lg shadow-md">
+                </div>
+                <div class="md:w-2/3 p-6 md:p-8">
+                    <h1 class="text-4xl font-bold text-primary mb-4">The Gem Language Bridge Association</h1>
+                    
+                    
+                    <div class="space-y-4 text-gray-700 leading-relaxed">
+                        <p>The Gem Language Bridge Association is composed of students from the School of Gemology & Art Design and the School of Foreign Languages.</p>
+                        
+                        <p>Its daily activities include: building a specialized gem terminology database by leveraging members’ professional expertise to facilitate communication between Wuzhou’s gem industry and foreign merchants; translating stories about Wuzhou’s gem culture to help foreign merchants grasp the industry’s development history and boost their willingness to cooperate; organizing monthly lectures and seminars to connect local gem enterprises with interested foreign merchants, thereby increasing collaboration opportunities and promoting Wuzhou’s gem industry to enhance its visibility.</p>
+                        
+                        <p>Serving as a communication and cooperation bridge between Wuzhou’s gem industry and foreign merchants, the association deepens mutual understanding through language services and elevates the profile of Wuzhou’s gem industry.</p>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <!-- 底部信息 -->
+    <footer class="bg-primary text-white py-10 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/60">
+                <p>© 2025宝石语言桥官方网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="navHighlight">
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.classList.add('text-white');
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.classList.remove('text-white');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

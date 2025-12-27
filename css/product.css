@@ -1,0 +1,52 @@
+/* 导航链接样式 */
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 50%;
+    background-color: white;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* 电影卡片样式 */
+.movie-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* 筛选按钮样式 */
+.filter-btn.active {
+    background-color: #e75a88;
+    color: white;
+}
+
+/* 视图切换按钮样式 */
+.view-toggle-btn.active {
+    background-color: #e75a88;
+    color: white;
+}
+
+/* 字体设置 */
+body {
+    font-family: 'Noto Sans SC', sans-serif;
+}
+
+/* Remix Icon 修复 */
+:where([class^="ri-"])::before {
+    content: "\f3c2";
+} 
